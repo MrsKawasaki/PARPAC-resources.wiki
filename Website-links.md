@@ -136,66 +136,66 @@ https://moonshotteam.com/white-supremacy-search-trends/
 https://theintercept.com/2021/11/15/democrats-voters-virginia-glenn-youngkin/
 voter motivations to pay attention to
 
-**https://www.propublica.org/article/oath-keepers-in-the-state-house-how-a-militia-movement-took-root-in-the-republican-mainstream **
-****oathkeepers currently in offices****
+https://www.propublica.org/article/oath-keepers-in-the-state-house-how-a-militia-movement-took-root-in-the-republican-mainstream
+oathkeepers currently in offices
 
-**https://www.vanityfair.com/news/2021/02/trumpism-the-proud-boys-and-the-extremist-allure-for-people-of-color **
-****how the right targets PoC for recruitment****
+https://www.vanityfair.com/news/2021/02/trumpism-the-proud-boys-and-the-extremist-allure-for-people-of-color
+how the right targets PoC for recruitment
 
-**https://adage.com/article/media/reddit-redoubles-omnicom-partnership-it-looks-go-mainstream-brands/2321076 **
-****Reddit's advertising group****
+https://adage.com/article/media/reddit-redoubles-omnicom-partnership-it-looks-go-mainstream-brands/2321076
+Reddit's advertising group
 
-**https://medium.com/cybersecurity-for-democracy/cybersecurity-for-democracy-45805983e6d4 **
-****studies on how right-wing messaging spreads****
+https://medium.com/cybersecurity-for-democracy/cybersecurity-for-democracy-45805983e6d4
+studies on how right-wing messaging spreads
 
-**https://github.com/aoristic-prolixity/Parlerwatch-Resources**
+https://github.com/aoristic-prolixity/Parlerwatch-Resources
 
-**https://parler.adatascienti.st/**
+https://parler.adatascienti.st/
 
-**https://www.documentcloud.org/documents/6550452-Trump-Defense-Team-Coalition-Players-Screenshot **
-****pro-Trump groups to watch****
+https://www.documentcloud.org/documents/6550452-Trump-Defense-Team-Coalition-Players-Screenshot
+pro-Trump groups to watch
 
-**https://www.freedomworks.org/content/2021-house-scorecard **
-****freedomwork’s ranking of their politicians, can use to see who they are mad at for different issues****
+https://www.freedomworks.org/content/2021-house-scorecard
+freedomwork’s ranking of their politicians, can use to see who they are mad at for different issues
 
-**https://www.freedomworks.org/issues **
-****important issues they’re into****
+https://www.freedomworks.org/issues
+important issues they’re into
 
-**https://engagetheright.com/2022-elections/drain-the-swamp#red **
-****who the right wants to primary and for what****
+https://engagetheright.com/2022-elections/drain-the-swamp#red
+who the right wants to primary and for what
 
-**https://www.actforamerica.org/act-now/stopsocialistcompromise **
-****different site complaining about which republicans they have problems with****
+https://www.actforamerica.org/act-now/stopsocialistcompromise
+different site complaining about which republicans they have problems with
 
-**https://www.actforamerica.org/takeaction **
-****more issues they care about****
+https://www.actforamerica.org/takeaction
+more issues they care about
 
-**https://defendinged.org/expose/ **
-****FOIA laws by state****
+https://defendinged.org/expose/
+FOIA laws by state
 
-**https://apnews.com/article/business-health-coronavirus-pandemic-3157002e9d011e5283f55886b1c7078a **
-****school astroturf groups****
+https://apnews.com/article/business-health-coronavirus-pandemic-3157002e9d011e5283f55886b1c7078a
+school astroturf groups
 
-**https://1776unites.com/library/ **
-****books they recommend to each other****
+https://1776unites.com/library/
+books they recommend to each other
 
-**https://momsforamerica.us/mfa-action/trending-issues/ issues from the white women/mom side. **
-****They’re helping craft culture war shit****
+https://momsforamerica.us/mfa-action/trending-issues/ issues from the white women/mom side.
+They’re helping craft culture war shit
 
-**https://www.americanmajority.org/american-majority-resources/ **
-****go to right-wing sources to see what bullshit they’re focusing on and how they frame it****
+https://www.americanmajority.org/american-majority-resources/
+go to right-wing sources to see what bullshit they’re focusing on and how they frame it
 
-**https://www.biblicalvoter.com/liberty-scorecard **
-****christian right’s views on politicians****
+https://www.biblicalvoter.com/liberty-scorecard
+christian right’s views on politicians
 
-**https://antifascistnetwork.org/category/resources/ **
-****UK site with guides for organizing****
+https://antifascistnetwork.org/category/resources/
+UK site with guides for organizing
 
-**https://heritageaction.com/ **
-****one of the big right-wing sites for info for them****
+https://heritageaction.com/
+one of the big right-wing sites for info for them
 
-**https://mailchi.mp/gawtp/voter-guide?fbclid=IwAR0Fq6TgW2-ZLRb5mi6npSpMI4etwYsRHF03E7xQG4fs2RP66F8qfPETqVk **
-****2020 info but lists how they decide who are RINOS****
+https://mailchi.mp/gawtp/voter-guide?fbclid=IwAR0Fq6TgW2-ZLRb5mi6npSpMI4etwYsRHF03E7xQG4fs2RP66F8qfPETqVk
+2020 info but lists how they decide who are RINOS
 
-**https://www.thegatewaypundit.com/ **
-****another big source for right-wing “news” includes links to recommended right-wing sites****
+https://www.thegatewaypundit.com/
+another big source for right-wing “news” includes links to recommended right-wing sites
